@@ -35,42 +35,13 @@ projectLinks.forEach((link) => {
 
 // Resume download functionality
 resumeDownloadLinks.forEach((link) => {
-  link.addEventListener("click", function(e) {
-    e.preventDefault();
-    
-    // Add download animation
+  // Each link downloads its own PDF via its href + download attribute;
+  // this just adds a small press animation.
+  link.addEventListener("click", function () {
     this.style.transform = "scale(0.95)";
     setTimeout(() => {
       this.style.transform = "";
     }, 150);
-    
-    // Try to download PDF first, fallback to HTML
-    const pdfUrl = "./assets/resume/Flutter_Resume.pdf";
-    const htmlUrl = "./assets/resume/Heet_Jivani_Resume.html";
-    
-    // Create a temporary link to trigger download
-    const downloadLink = document.createElement('a');
-    downloadLink.href = pdfUrl;
-    downloadLink.download = "Flutter_Resume.pdf";
-    
-    // Add error handling for PDF download
-    downloadLink.onerror = function() {
-      console.log("PDF download failed, opening HTML version");
-      window.open(htmlUrl, '_blank');
-    };
-    
-    // Add success handling
-    downloadLink.onload = function() {
-      console.log("Resume download successful");
-    };
-    
-    // Trigger download
-    document.body.appendChild(downloadLink);
-    downloadLink.click();
-    document.body.removeChild(downloadLink);
-    
-    // Optional: Track download (you can add analytics here)
-    console.log("Resume download initiated");
   });
   
   // Add mouse effects for resume links

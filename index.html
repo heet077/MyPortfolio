@@ -16,8 +16,11 @@
         left: 50%;
         transform: translateX(-50%);
         z-index: 101;
+        display: flex;
+        gap: 8px;
+        white-space: nowrap;
       }
-      
+
       .header-resume-btn {
         display: inline-flex;
         align-items: center;
@@ -270,9 +273,13 @@
         </div>
 
         <div class="header-resume-download">
-          <a href="./assets/resume/Flutter_Resume.pdf" download class="header-resume-btn">
-            <ion-icon name="document-text-outline"></ion-icon>
-            Resume
+          <a href="./assets/resume/Flutter_Resume.pdf" download="Heet_Jivani_Flutter_Resume.pdf" class="header-resume-btn" title="Download Mobile App (Flutter) Resume">
+            <ion-icon name="phone-portrait-outline"></ion-icon>
+            Mobile Resume
+          </a>
+          <a href="./assets/resume/Heet_Resume_MERN.pdf" download="Heet_Jivani_FullStack_Resume.pdf" class="header-resume-btn" title="Download Full Stack (MERN) Resume">
+            <ion-icon name="globe-outline"></ion-icon>
+            Web Resume
           </a>
         </div>
 
@@ -319,9 +326,14 @@
               <div class="about-cta">
                 <a href="#contact" class="skills-cta">Hire me</a>
                 <span>—</span>
-                <a href="./assets/resume/Flutter_Resume.pdf" download class="exp-cta resume-download">
+                <a href="./assets/resume/Flutter_Resume.pdf" download="Heet_Jivani_Flutter_Resume.pdf" class="exp-cta resume-download">
                   <ion-icon name="download-outline"></ion-icon>
-                  Download Resume
+                  Mobile Resume
+                </a>
+                <span>·</span>
+                <a href="./assets/resume/Heet_Resume_MERN.pdf" download="Heet_Jivani_FullStack_Resume.pdf" class="exp-cta resume-download">
+                  <ion-icon name="download-outline"></ion-icon>
+                  Web Resume
                 </a>
               </div>
             </div>
