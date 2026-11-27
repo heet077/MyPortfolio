@@ -63,6 +63,24 @@
       }
       
       /* Responsive styles */
+      /* Hero role subtitle */
+      .landing-text .landing-role {
+        font-size: 1.4rem;
+        font-weight: 600;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--mainColor);
+        margin: -0.5rem 0 1rem;
+        padding: 0 1rem;
+      }
+
+      @media screen and (max-width: 600px) {
+        .landing-text .landing-role {
+          font-size: 0.95rem;
+          letter-spacing: 1.5px;
+        }
+      }
+
       @media screen and (max-width: 900px) {
         .header-resume-download {
           top: 0.5rem;
@@ -114,47 +132,47 @@
     </style>
 
     <!-- Primary Meta Tags -->
-    <title>Heet Jivani | Mobile App Developer</title>
+    <title>Heet Jivani | Mobile App &amp; Full Stack Developer</title>
     <meta
       name="title"
-      content="Heet Jivani | Mobile App Developer"
+      content="Heet Jivani | Mobile App &amp; Full Stack Developer"
     />
     <meta
       name="Keywords"
-      content="Heet Jivani, Heet Portfolio, Frontend Engineer, Mobile app Developer, Code, Communication, App Development,Android Developer, Flutter Developer, ios Developer, Android Engineer, User Experience, UI/UX Design, Portfolio, Front-End Developer, Developer, UI Engineer"
+      content="Heet Jivani, Heet Portfolio, Full Stack Developer, Full-Stack Web Developer, React Developer, Laravel Developer, Node.js Developer, Web Developer, Backend Developer, Frontend Engineer, Mobile app Developer, Code, Communication, App Development,Android Developer, Flutter Developer, ios Developer, Android Engineer, User Experience, UI/UX Design, Portfolio, Front-End Developer, Developer, UI Engineer"
     />
     <meta
       name="description"
-      content=" Israel Mitolu is a skilled Frontend Engineer and Technical Writer with experience in crafting elegant and efficient code, and communicating technical solutions to a diverse audience."
+      content="Heet Jivani is a Mobile App &amp; Full Stack Developer building cross-platform Flutter apps and modern web applications with React, Laravel, Node.js, Supabase and Firebase."
     />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://israelmitolu.netlify.app/" />
+    <meta property="og:url" content="https://heetfolio.me/" />
     <meta
       property="og:title"
-      content="Heet Jivani | Mobile App Developer"
+      content="Heet Jivani | Mobile App &amp; Full Stack Developer"
     />
     <meta
       property="og:description"
-      content=" Israel Mitolu is a skilled Frontend Engineer and Technical Writer with experience in crafting elegant and efficient code, and communicating technical solutions to a diverse audience."
+      content="Heet Jivani is a Mobile App &amp; Full Stack Developer building cross-platform Flutter apps and modern web applications with React, Laravel, Node.js, Supabase and Firebase."
     />
     <meta property="og:image" content="/assets/img/seo-img.png" />
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://israelmitolu.netlify.app/" />
+    <meta property="twitter:url" content="https://heetfolio.me/" />
     <meta
       property="twitter:title"
-      content="Heet Jivani | Mobile App Developer"
+      content="Heet Jivani | Mobile App &amp; Full Stack Developer"
     />
     <meta
       property="twitter:description"
-      content=" Israel Mitolu is a skilled Frontend Engineer and Technical Writer with experience in crafting elegant and efficient code, and communicating technical solutions to a diverse audience."
+      content="Heet Jivani is a Mobile App &amp; Full Stack Developer building cross-platform Flutter apps and modern web applications with React, Laravel, Node.js, Supabase and Firebase."
     />
     <meta
       property="twitter:image"
-      content="https://israelmitolu.netlify.app/assets/img/seo-img.png"
+      content="https://heetfolio.me/assets/img/seo-img.png"
     />
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.7.0/gsap.min.js"></script>
 
@@ -260,8 +278,9 @@
 
         <div class="landing-text">
           <h1>Heet Jivani</h1>
+          <h5 class="landing-role">Mobile App Developer &amp; Full Stack Developer</h5>
           <p>My approach to software engineering is simple:
-            <i>build cross-platform solutions with purpose, scalability, and attention to user experience.</i></p
+            <i>build cross-platform apps and full stack web solutions with purpose, scalability, and attention to user experience.</i></p
           >
         </div>
       </header>
@@ -281,10 +300,13 @@
                 <h2>About Me</h2>
               </div>
               <p
-                >Hello there, I’m Heet Jivani – a Flutter developer and technology enthusiast with a passion for building scalable, cross-platform applications that combine functionality with a seamless user experience. My mission is to create digital solutions that are not only efficient and reliable but also user-focused and accessible.
+                >Hello there, I’m Heet Jivani – a Mobile App &amp; Full Stack Developer and technology enthusiast with a passion for building scalable, cross-platform apps and end-to-end web applications that combine functionality with a seamless user experience. My mission is to create digital solutions that are not only efficient and reliable but also user-focused and accessible.
                 <br />
                 <br />
                 With hands-on experience as a Flutter Developer Intern and multiple projects under my belt, I specialize in developing apps powered by Flutter, Supabase, and Firebase, integrating features like authentication, QR code scanning, GPS verification, and real-time databases. I follow MVVM architecture and clean code principles to ensure maintainable, production-ready software.
+                <br />
+                <br />
+                On the web side, I work across the full stack – building responsive frontends with React, TypeScript, and Tailwind CSS, and robust backends with Laravel, PHP, Node.js, and REST APIs on top of MySQL, PostgreSQL, and MongoDB. From database design to deployment on Vercel and Netlify, I can take a product from idea to production on both mobile and web.
                 <br />
                 <br />
                 Beyond coding, I’m deeply interested in business strategy, product management, and data-driven growth, which helps me approach development with both a technical and strategic mindset. I also enjoy mentoring juniors and collaborating across teams to bring ideas to life.
@@ -323,17 +345,38 @@
                 >
               </div>
               <div class="service-item">
-                <ion-icon name="book-outline"></ion-icon>
-                <h5>Backend Integration & APIs</h5>
+                <ion-icon name="layers-outline"></ion-icon>
+                <h5>Full Stack Web Development</h5>
                 <p
-                  >I specialize in integrating Supabase, Firebase, and REST APIs for secure authentication, real-time databases, and cloud storage.</p
+                  >I build end-to-end web applications with React, TypeScript, and Tailwind CSS on the frontend and Laravel, PHP, and Node.js on the backend.</p
+                >
+              </div>
+              <div class="service-item">
+                <ion-icon name="book-outline"></ion-icon>
+                <h5>Backend Development & APIs</h5>
+                <p
+                  >I design and build REST APIs and integrate Supabase, Firebase, and SQL/NoSQL databases for secure authentication, real-time data, and cloud storage.</p
+                >
+              </div>
+              <div class="service-item">
+                <ion-icon name="server-outline"></ion-icon>
+                <h5>Database Design & Deployment</h5>
+                <p
+                  >I model data in MySQL, PostgreSQL, and MongoDB and ship production-ready apps to the cloud with Vercel, Netlify, and Firebase Hosting.</p
                 >
               </div>
               <div class="service-item">
                 <ion-icon name="color-wand-outline"></ion-icon>
                 <h5>UI/UX Optimization</h5>
                 <p
-                  >I design and implement user-friendly interfaces with a focus on clean architecture (MVVM), responsive layouts, and smooth interactions.</p
+                  >I design and implement user-friendly interfaces for mobile and web with a focus on clean architecture (MVVM), responsive layouts, and smooth interactions.</p
+                >
+              </div>
+              <div class="service-item">
+                <ion-icon name="phone-portrait-outline"></ion-icon>
+                <h5>Mobile + Web Product Builds</h5>
+                <p
+                  >I take products from idea to launch with a shared backend powering both the Flutter mobile app and the web dashboard or admin panel.</p
                 >
               </div>
             </div>
@@ -479,7 +522,7 @@
               </div>
               <div class="project-box__content">
                 <h3>Meal Attendance</h3>
-                <h5>Laravel, PHP, MySQL, Blade (with optional Vue.js), QR Code generation, Laravel Mail
+                <h5>Laravel, PHP, MySQL, Blade (with optional Vue.js), QR Code generation, Laravel Mail</h5>
               </div>
             </div>
 
@@ -569,7 +612,7 @@
               </div>
               <div class="project-box__content">
                 <h3>Reactique</h3>
-                <h5>RReact 19, JavaScript (ES6+), Vite, React Router, Hooks, State Management, REST API Integration, Responsive Design,  Interactive UI, and Modular Development.</h5>
+                <h5>React 19, JavaScript (ES6+), Vite, React Router, Hooks, State Management, REST API Integration, Responsive Design,  Interactive UI, and Modular Development.</h5>
               </div>
             </div>
 
